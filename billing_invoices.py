@@ -4,7 +4,7 @@ import subprocess
 from flask import Flask, request, jsonify
 
 app = Flask(__name__)
-DB_PATH = "invoices.db"
+DB_PATH = "billing.db"
 
 
 @app.route("/invoices/search")
