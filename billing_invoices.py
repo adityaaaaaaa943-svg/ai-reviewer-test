@@ -1,3 +1,4 @@
+"""Billing invoice endpoints: search by customer and export."""
 import sqlite3
 import subprocess
 
